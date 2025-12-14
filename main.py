@@ -2,7 +2,11 @@ from fastapi import FastAPI
 
 app = FastAPI()
 
-@app.get("/")
+@app.get("/course")
 
-def fastapi():
-    return{"django" : "api"}
+def studymart():
+    return {"course": "django backend api depelopment "}
+
+@app.get("/django/api")
+def django():
+    return {"type": "basic to advenced api"}
